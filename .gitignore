@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+
+# venv
+.venv/
+venv/
+
+# vscode
+.vscode/
+
+# logs
+logs/
+
+# data
+data/
+
+# streamlit
+.streamlit/
+
+# env
+.env
